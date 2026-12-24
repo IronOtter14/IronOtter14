@@ -1,16 +1,28 @@
-## Hi there 👋
+# Good morning, I'm IronOtter14 🧠
 
-<!--
-**IronOtter14/IronOtter14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · JavaScript
 
-Here are some ideas to get you started:
+> Good evening, I'm a cloud engineer. English & Indonesian speaker. Python tinkerer. Never far from painting. Writing more C. 🍕
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About me
+
+- 🔭 Currently building a local-first app
+- 🎯 Interested in clean code and CSS
+
+### Things I build with
+
+- Python, Go & Rust
+- JavaScript & React
+- Haskell
+- PHP
+- SQL
+
+### Off the clock
+
+- ⚡ I read changelogs for fun.
+
+_Feel free to reach out if something here resonates._
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
